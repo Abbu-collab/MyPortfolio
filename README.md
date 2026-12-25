@@ -29,11 +29,9 @@ This portfolio is designed as a clean, responsive one-page site for a final-year
   - GitHub: https://github.com/Abbu-collab/movie-trailer
 - **Movie Management System**: Java console application for managing movie data with add, delete, and view features.
 
-## Usage
+## Deployment
 
-1. Open `index.html` in a browser.
-2. Use the navigation links to explore sections.
-3. Click project links to view the live demo or GitHub repository.
+Live Url: https://abbu-collab.github.io/MyPortfolio/
 
 ## Contact
 
